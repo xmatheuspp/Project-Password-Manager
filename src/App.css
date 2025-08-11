@@ -1,0 +1,17 @@
+.valid-password-check {
+  color: #aeffb6;
+}
+
+.invalid-password-check {
+  color: #f58989;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: row;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
